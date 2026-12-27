@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>RussReader</title>
+<meta name="claude:search" content="Product page for RussReader, a tiny Mac menu bar RSS reader with zero tracking. Centered minimal layout with lettering drawn from the app logo, a download button, a GitHub link and cropped screenshots.">
+<meta name="description" content="Tiny RSS reader for the Mac menu bar. Zero tracking, free and open source.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="assets/icon.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#141414,#f5f5f5);--btn:#ff6a1f;--bt:#141414}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@font-face{font-family:Russ;src:url(assets/russ.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Geist;src:url(assets/geist.woff2) format("woff2");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Geist,-apple-system,sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:4px}img,svg{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+h1{margin:0;font:400 72px/1 Russ,Geist,sans-serif}
+.lead{font-size:21px;line-height:1.4;margin:0 0 26px;max-width:22em;text-wrap:balance}
+.go{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center}
+.btn{--or:#ff6a1f;position:relative;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;color:#141414;font-weight:600;text-decoration:none;white-space:nowrap;-webkit-tap-highlight-color:transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s}
+.btn:active{transform:scale(.97)}
+.btn i{display:grid;place-items:center;flex:none;overflow:hidden}.btn i svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.btn{padding:0 6px 0 26px;border-radius:28px;background:var(--ink);color:var(--bg);gap:18px}
+.btn i{order:1;width:44px;height:44px;border-radius:50%;background:var(--or);color:#141414}
+.btn:hover svg{animation:drop .45s}
+@media(max-width:560px){.btn{justify-content:space-between}}
+@keyframes drop{49%{transform:translateY(30px)}50%{transform:translateY(-30px)}}
+@media(prefers-reduced-motion:reduce){.btn,.btn svg{transition:none!important;animation:none!important}}
+.src{display:inline-flex;align-items:center;min-height:54px;font-weight:500}
+small{display:block;font-size:15px;margin-top:10px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+figure{margin:0}figure img{width:100%;border-radius:20px}figcaption{margin-top:18px;max-width:30em}
+b{font-weight:650}
+.facts{font-size:clamp(25px,3.2vw,40px);line-height:1.3;letter-spacing:-.02em;margin:0;text-wrap:pretty}
+footer{display:flex;flex-wrap:wrap;gap:4px 26px;align-items:center;font-size:16px}footer a{display:inline-flex;align-items:center;min-height:44px}footer span{margin-left:auto}
+@media(max-width:560px){.pair{grid-template-columns:minmax(0,1fr)}.btn{width:100%}footer span{margin-left:0;flex-basis:100%}}
+main{overflow:hidden}
+.hero{display:grid;justify-items:center;text-align:center;padding:clamp(40px,7vh,80px) 20px 0}
+.glyph{width:96px;margin-bottom:26px}h1{font-size:clamp(54px,8.4vw,116px);margin-bottom:18px}
+.go{justify-content:center}
+.fan{display:grid;grid-template-columns:minmax(0,1fr) 380px minmax(0,1fr);gap:32px;align-items:center;width:min(1320px,100%);margin:clamp(36px,6vh,64px) auto 0}
+.fan figure img{border-radius:18px}.fan figcaption{font-size:16px;margin-inline:auto}
+.end{max-width:1120px;margin:auto;padding:clamp(64px,9vw,120px) max(4vw,20px) 28px}.facts{margin-bottom:clamp(64px,8vw,110px)}
+@media(max-width:1000px){.fan{grid-template-columns:repeat(2,minmax(0,1fr))}.fan .list{grid-column:1/-1;grid-row:1;width:min(380px,100%);justify-self:center}.fan figure{align-self:start}}
+@media(max-width:560px){.fan{grid-template-columns:minmax(0,1fr)}.go{width:100%}.src{margin:auto}}
+</style></head><body>
+<main><section class="hero"><svg class="glyph" viewBox="90 -56 890 796" aria-hidden="true"><path fill="var(--ink)" d="M 398.5 119.3 C 403.9 119.3 409.2 119.3 414.6 119.2 C 494.0 118.9 568.9 134.7 628.7 190.0 C 642.2 203.4 652.8 218.6 661.9 235.3 C 663.5 238.0 663.5 238.0 665.0 240.8 C 673.8 257.3 679.4 274.2 684.3 292.1 C 684.8 293.9 685.3 295.7 685.8 297.5 C 696.8 345.2 684.7 396.1 660.4 437.6 C 645.9 460.0 628.7 477.1 605.4 490 C 603.5 491.0 601.7 492.1 599.7 493.1 C 598.0 494.0 596.3 494.9 594.6 495.8 C 590.4 498.7 590.4 498.7 589.8 503.9 C 591.2 510.8 593.8 513.0 599.1 517.6 C 600.6 519.0 602.2 520.3 603.8 521.7 C 618.0 531.2 633.4 529.9 650 530.1 C 677.9 530.9 700.4 533.6 722.8 551.7 C 724.1 552.7 725.3 553.6 726.6 554.6 C 744.3 570.2 753.8 595.2 755.8 618.1 C 757.1 647.4 745.1 674.6 726.0 696.3 C 723.0 699.5 719.9 702.7 716.8 705.8 C 715.6 707.0 714.5 708.2 713.3 709.4 C 687.6 734 650.7 737.3 616.9 737.0 C 575.9 736.0 542.9 722.4 514.5 692.7 C 496.3 673.1 483.2 651.7 471.8 627.7 C 463.5 610.5 454.9 595.2 436.8 587.2 C 416.5 580.5 400.1 581.1 380.9 590.6 C 360.8 602.6 351.5 623.2 342.3 643.9 C 334.5 660.6 326.8 675.5 314.7 689.6 C 313.5 691.2 312.3 692.7 311.1 694.3 C 292.8 717.1 264.4 732.5 235.5 736.3 C 203.8 738.2 177.7 735.2 150.3 718.0 C 148.1 716.8 148.1 716.8 146.0 715.5 C 120.4 698.4 104.5 667.6 97.7 638.5 C 92.7 611.8 95.0 587.2 109.6 563.9 C 122.4 546.2 137.6 535.8 158.4 529.5 C 180.4 522.6 193.1 510.2 205.1 490.8 C 209.0 483.3 212.4 475.6 215.9 467.9 C 224.6 449.1 233.6 433.1 247.7 417.8 C 249.2 416.2 250.8 414.5 252.4 412.8 C 279.1 386.3 319.0 373.6 356.0 372.6 C 376.1 373.0 394.9 377.3 413.7 384.1 C 433.0 391.0 452.1 397.0 472.1 388.4 C 484.8 375.8 493.2 364.3 493.5 345.9 C 492.6 331.1 488.1 320.2 478.6 308.8 C 451.4 286.1 418.3 286.7 384.7 289.5 C 369.2 291.3 355.4 296.7 343.1 306.3 C 341.2 307.8 339.2 309.3 337.2 310.8 C 330.9 316.2 325.7 322.3 320.3 328.5 C 300.6 351.3 277.3 366.7 246.6 369.9 C 222.4 370.7 205.2 364.1 186.8 348.9 C 184.8 347.5 182.8 346.2 180.7 344.8 C 180.7 343.5 180.7 342.1 180.7 340.8 C 179.4 340.8 178.0 340.8 176.6 340.8 C 159.1 319.1 149.8 289.5 152.3 261.7 C 156.6 233.5 166.1 214.0 184.8 192.7 C 185.8 191.5 186.9 190.2 188.0 189.0 C 240.5 132.4 325.2 119.3 398.5 119.3Z"/><g fill="none" stroke="#ff6a1f" stroke-width="68" stroke-linecap="round"><path d="M706 92c74 34 122 100 126 178"/><path d="M752-18c114 48 186 158 190 288"/></g></svg><h1>RussReader</h1><p class="lead">Tiny RSS reader. Zero tracking.</p><div class="go"><a class="btn" href="https://github.com/longden/RussReader/releases/latest/download/RussReader-arm64.zip"><i><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2v13M3.500 9.500 9 15l5.500-5.500"/></svg></i><span>Download for Mac</span></a><a class="src" href="https://github.com/longden/RussReader">Source on GitHub</a></div><small>Lives in your menu bar. Free, for Apple silicon, macOS 14 or later.</small><div class="fan"><figure><img src="assets/article-top.webp" width="756" height="527" alt="An article open inside RussReader"><figcaption><b>Read in place.</b> Articles open right in the panel, with headings, quotes and images.</figcaption></figure><img class="list" src="assets/list-light.webp" width="758" height="1038" alt="RussReader's unread list"><figure><img src="assets/rule-action.webp" width="820" height="572" alt="A filter rule: highlight when the title contains OpenAI"><figcaption><b>Filter the rest.</b> Rules highlight, hide, star or notify you about matching articles.</figcaption></figure></div></section><div class="end"><p class="facts"><b>Zero tracking</b> means no crash reports either. <b>Paste any site</b> and it finds the feed. <b>Private feeds</b> keep their logins in your Keychain. <b>OPML and CSV</b> go in and out.</p><footer><a href="https://github.com/longden/RussReader/releases/latest/download/RussReader-arm64.zip">Download</a><a href="https://github.com/longden/RussReader">GitHub</a><a href="https://github.com/longden/RussReader/releases">All releases</a><span>Open source, MIT license</span></footer></div></main>
+</body></html>
